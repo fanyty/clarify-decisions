@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decision Clarifier"
+  short_description: "Clarify decisions for non-technical leaders"
+  default_prompt: "Use $clarify-decisions to turn my vague idea into a clear, reviewable decision."
